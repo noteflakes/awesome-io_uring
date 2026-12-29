@@ -63,6 +63,9 @@ you're awesome and this project wouldn't be possible without you!
 
 ## C/C++
 
+* [cnetmod](https://github.com/banderzhm/cnetmod) - Cross-platform C++23 Modules
+  async networking engine and full-stack protocol library built on `io_uring`,
+  `IOCP`, and `kqueue` (HTTP/1.1-3, WebSocket, gRPC, ORM, Kafka, MQTT, Raft).
 * [ioucontext](https://github.com/pallas/ioucontext) - A coöperative
   multitasking framework based on `liburing` and `libucontext`.
 * [libfev](https://github.com/patrykstefanski/libfev) - A library for events and
