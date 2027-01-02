@@ -125,6 +125,7 @@ you're awesome and this project wouldn't be possible without you!
 * [Cachegrand](https://github.com/danielealbano/cachegrand) - an open-source
   fast, scalable and secure Key-Value
 * [Dragonfly](https://github.com/dragonflydb/dragonfly) - A modern replacement for Redis and Memcached
+* [kv-offload-bench](https://github.com/stars-spark/kv-offload-bench) - C++20 NVMe-to-VRAM LLM KV-cache offloading benchmark comparing `io_uring`, `SQPOLL`, `libaio`, `psync`, and `mmap`
 * [plocate](https://plocate.sesse.net/) - a much faster `locate` using io_uring
 * [Short-circuit](https://github.com/3541/short-circuit) - High-performance web
   server for Linux, built on io_uring
